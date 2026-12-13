@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  /* The font family is handled by the Geist or Inter font classes in layout.tsx. */
+}
+
+/* Custom styles for the prose content in the releases page */
+.prose {
+  max-width: none;
+}
+
+.prose a {
+  color: #22d3ee; /* Tailwind's cyan-400 */
+  text-decoration: none;
+}
+
+.prose a:hover {
+  text-decoration: underline;
+}
